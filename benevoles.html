@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Espace Bénévoles — Share & Care</title>
+<link rel="icon" href="assets/logo-mark.png">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="benevoles">
+<header><div class="nav">
+<a class="brand" href="index.html"><img src="assets/logo-mark.png" alt="Logo Share & Care"><span>Share &amp; Care<small>Collecte solidaire de vêtements</small></span></a>
+<nav>
+<a data-nav="accueil" href="index.html">Accueil</a>
+<a data-nav="benevoles" href="benevoles.html">Bénévoles</a>
+<a data-nav="organisations" href="organisations.html">Organisations</a>
+<a data-nav="projet" href="projet.html">Le projet</a>
+<a data-nav="contact" href="contact.html">Contact</a>
+</nav></div></header>
+
+<main class="wrap"><div class="blob b1"></div><div class="blob b2"></div>
+<section>
+<span class="kicker">🤲 Espace Bénévoles</span>
+<h1>Donne, trie,<br>fais sourire.</h1>
+<p class="lead">Tu as des vêtements en bon état que tu ne portes plus ? Dépose-les à un point de collecte, ou rejoins l'équipe : communication, collecte, stock &amp; tri, ou distribution.</p>
+</section>
+
+<section class="grid g2">
+<form class="card local-form tilt" data-kind="Don de vêtements">
+<h2>🎁 Je fais un don</h2>
+<div class="row2">
+<div><label>Nom complet</label><input name="nom" required placeholder="Ton nom"></div>
+<div><label>Téléphone / e-mail</label><input name="contact" required placeholder="06… ou e-mail"></div>
+</div>
+<label>Que donnes-tu ? (nombre de pièces)</label>
+<div class="row2">
+<div><label>Hauts / manteaux</label><input class="qty" type="number" min="0" value="0" name="hauts"></div>
+<div><label>Pantalons / robes</label><input class="qty" type="number" min="0" value="0" name="bas"></div>
+<div><label>Vêtements enfants</label><input class="qty" type="number" min="0" value="0" name="enfants"></div>
+<div><label>Chaussures / accessoires</label><input class="qty" type="number" min="0" value="0" name="chaussures"></div>
+</div>
+<div><b>Total : <span id="donTotal">0</span> pièces</b> <span class="note">— objectif global : 200+</span>
+<div class="progress" style="margin-top:8px"><i id="donBar"></i></div></div>
+<div class="row2">
+<div><label>État des vêtements</label><select name="etat"><option>Propres et en bon état</option><option>À laver avant dépôt</option><option>Quelques pièces abîmées</option></select></div>
+<div><label>Point de collecte</label><select name="point"><option>EST Salé — hall principal</option><option>EST Salé — bibliothèque</option><option>Point mobile (à confirmer)</option></select></div>
+</div>
+<label>Message (optionnel)</label><textarea name="message" rows="2" placeholder="Ex. : je peux déposer samedi matin"></textarea>
+<button class="btn" type="submit">Enregistrer mon don</button>
+<div class="success"></div>
+</form>
+
+<div>
+<form class="card local-form tilt" data-kind="Inscription bénévole">
+<h2>🙋 Devenir bénévole</h2>
+<div class="row2">
+<div><label>Nom complet</label><input name="nom" required></div>
+<div><label>Téléphone / e-mail</label><input name="contact" required></div>
+</div>
+<label>Rôle souhaité</label>
+<select name="role">
+<option>📣 Communication — promouvoir la collecte</option>
+<option>📦 Collecte — réceptionner les vêtements</option>
+<option>🏷️ Stock — trier et classer</option>
+<option>🎁 Distribution — organiser la remise</option>
+</select>
+<label>Disponibilités</label><input name="dispo" placeholder="Ex. : week-ends, J8 à J14…">
+<button class="btn sun" type="submit">Rejoindre l'équipe</button>
+<div class="success"></div>
+</form>
+
+<div class="card" style="margin-top:20px"><h3>Mes demandes</h3><div id="myDemands"></div></div>
+</div>
+</section>
+
+<section>
+<h2>Guide du don parfait</h2>
+<div class="grid g3">
+<div class="card tilt"><div class="z"><h3>✓ Accepté</h3><ul class="clean"><li>Vêtements propres, lavés</li><li>En bon état, sans déchirure</li><li>Chaussures en paire</li><li>Vêtements d'hiver bienvenus ❄️</li></ul></div></div>
+<div class="card tilt"><div class="z"><h3>✕ Non accepté</h3><ul class="clean"><li>Vêtements sales ou abîmés</li><li>Sous-vêtements usagés</li><li>Dons d'argent ou de nourriture (hors périmètre du projet)</li></ul></div></div>
+<div class="card tilt"><div class="z"><h3>🏷️ Après ton don</h3><p class="lead" style="font-size:1rem">Tri par taille et catégorie en 4 jours, puis distribution aux bénéficiaires en 3 jours maximum.</p><div class="btnrow"><a class="btn ghost" href="organisations.html">Voir où vont les dons →</a></div></div></div>
+</div>
+</section>
+</main>
+
+<footer><img src="assets/logo-mark.png" alt="Share & Care">
+<p><b>Share &amp; Care</b> — « Donnez avec le cœur, partagez le bonheur »</p>
+<p class="note" style="color:#B9D3B2;margin-top:8px">Plateforme de démonstration du projet étudiant · EST Salé</p></footer>
+<script src="app.js"></script></body></html>

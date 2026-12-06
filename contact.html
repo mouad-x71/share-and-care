@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact & affiches — Share & Care</title>
+<link rel="icon" href="assets/logo-mark.png">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="contact">
+<header><div class="nav">
+<a class="brand" href="index.html"><img src="assets/logo-mark.png" alt="Logo Share & Care"><span>Share &amp; Care<small>Collecte solidaire de vêtements</small></span></a>
+<nav>
+<a data-nav="accueil" href="index.html">Accueil</a>
+<a data-nav="benevoles" href="benevoles.html">Bénévoles</a>
+<a data-nav="organisations" href="organisations.html">Organisations</a>
+<a data-nav="projet" href="projet.html">Le projet</a>
+<a data-nav="contact" href="contact.html">Contact</a>
+</nav></div></header>
+
+<main class="wrap"><div class="blob b1"></div><div class="blob b3"></div>
+<section>
+<span class="kicker">Contact &amp; affiches</span>
+<h1>Parle-nous,<br>partage l'affiche.</h1>
+<p class="lead">Une question sur la collecte, un partenariat, un point de dépôt ? Écris à l'équipe Share &amp; Care — ou partage l'affiche pour sensibiliser 100 étudiants et plus.</p>
+</section>
+
+<section class="grid g2">
+<div class="affiche tilt"><img src="assets/affiche.jpg" alt="Affiche officielle Share & Care"></div>
+<div>
+<form class="card local-form tilt" data-kind="Message de contact">
+<h2>✉️ Écrire à l'équipe</h2>
+<div class="row2">
+<div><label>Nom</label><input name="nom" required></div>
+<div><label>E-mail / téléphone</label><input name="contact" required></div>
+</div>
+<label>Tu es…</label>
+<select name="profil"><option>Un(e) étudiant(e) donateur(trice)</option><option>Un(e) bénévole</option><option>Une organisation bénéficiaire</option><option>Un sponsor / partenaire</option><option>Autre</option></select>
+<label>Message</label><textarea name="message" rows="4" required></textarea>
+<button class="btn" type="submit">Envoyer</button>
+<div class="success"></div>
+</form>
+<div class="card" style="margin-top:20px">
+<h3>Partager la collecte</h3>
+<p class="note">Chaque partage peut apporter un vêtement de plus vers l'objectif des 200+.</p>
+<div class="btnrow"><button class="btn sun" id="shareBtn" type="button">Partager le site</button>
+<a class="btn ghost" href="assets/affiche.jpg" download>Télécharger l'affiche</a></div>
+</div>
+<div class="card" style="margin-top:20px"><h3>Mes demandes</h3><div id="myDemands"></div></div>
+</div>
+</section>
+
+<section><div class="card tilt" style="text-align:center"><div class="z">
+<img src="assets/logo.png" alt="Logo Share & Care" style="width:200px;margin:auto">
+<p class="script" style="font-size:2rem;color:var(--green)">Un vêtement, un sourire</p>
+<p class="note">Merci pour votre attention ! — L'équipe Share &amp; Care, EST Salé</p>
+</div></div></section>
+</main>
+
+<footer><img src="assets/logo-mark.png" alt="Share & Care">
+<p><b>Share &amp; Care</b> — « Donnez avec le cœur, partagez le bonheur »</p>
+<p class="note" style="color:#B9D3B2;margin-top:8px">Projet étudiant · EST Salé · Encadré par Pr. Boujnouni</p></footer>
+<script src="app.js"></script></body></html>

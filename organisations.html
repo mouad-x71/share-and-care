@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Espace Organisations — Share & Care</title>
+<link rel="icon" href="assets/logo-mark.png">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="organisations">
+<header><div class="nav">
+<a class="brand" href="index.html"><img src="assets/logo-mark.png" alt="Logo Share & Care"><span>Share &amp; Care<small>Collecte solidaire de vêtements</small></span></a>
+<nav>
+<a data-nav="accueil" href="index.html">Accueil</a>
+<a data-nav="benevoles" href="benevoles.html">Bénévoles</a>
+<a data-nav="organisations" href="organisations.html">Organisations</a>
+<a data-nav="projet" href="projet.html">Le projet</a>
+<a data-nav="contact" href="contact.html">Contact</a>
+</nav></div></header>
+
+<main class="wrap"><div class="blob b1"></div><div class="blob b3"></div>
+<section>
+<span class="kicker">🏠 Espace Organisations</span>
+<h1>Recevoir les dons,<br>là où ils comptent.</h1>
+<p class="lead">Orphelinats (دار الأيتام), maisons de retraite (دار العجزة), associations de familles et centres sociaux : cet espace recense les structures bénéficiaires et leurs besoins, pour que chaque vêtement trié arrive à la bonne personne.</p>
+</section>
+
+<section>
+<h2>Structures bénéficiaires</h2>
+<div class="chips" style="margin:14px 0 20px">
+<button class="chip on" data-filter="tous">Toutes</button>
+<button class="chip" data-filter="orphelinat">👶 Orphelinats</button>
+<button class="chip" data-filter="retraite">👵 Maisons de retraite</button>
+<button class="chip" data-filter="familles">👨‍👩‍👧 Familles</button>
+<button class="chip" data-filter="social">🤲 Centres sociaux</button>
+</div>
+<div class="grid g2">
+<div class="card tilt" data-type="orphelinat"><div class="z">
+<span class="tag coral">Orphelinat · دار الأيتام</span>
+<h3 style="margin:10px 0">Enfants orphelins</h3>
+<p class="note">Bénéficiaires ciblés par le projet : vêtements enfants, toutes tailles, priorité hiver.</p>
+<div class="need"><span>Vêtements enfants 4–12 ans</span><b>60 pièces</b></div>
+<div class="need"><span>Manteaux &amp; pulls</span><b>25 pièces</b></div>
+<div class="need"><span>Chaussures enfants</span><b>20 paires</b></div>
+</div></div>
+<div class="card tilt" data-type="retraite"><div class="z">
+<span class="tag sun">Maison de retraite · دار العجزة</span>
+<h3 style="margin:10px 0">Personnes âgées</h3>
+<p class="note">Vêtements chauds et confortables pour les résidents, surtout pendant l'hiver.</p>
+<div class="need"><span>Pulls &amp; gilets chauds</span><b>30 pièces</b></div>
+<div class="need"><span>Pantalons confort</span><b>20 pièces</b></div>
+<div class="need"><span>Écharpes &amp; chaussettes</span><b>30 pièces</b></div>
+</div></div>
+<div class="card tilt" data-type="familles"><div class="z">
+<span class="tag">Familles défavorisées</span>
+<h3 style="margin:10px 0">Familles dans le besoin</h3>
+<p class="note">Distribution directe aux familles, par taille et catégorie, après le tri.</p>
+<div class="need"><span>Vêtements adultes</span><b>50 pièces</b></div>
+<div class="need"><span>Vêtements enfants</span><b>40 pièces</b></div>
+<div class="need"><span>Vêtements d'hiver</span><b>priorité</b></div>
+</div></div>
+<div class="card tilt" data-type="social"><div class="z">
+<span class="tag blue">Centre social</span>
+<h3 style="margin:10px 0">Personnes en précarité</h3>
+<p class="note">Remise organisée avec l'association partenaire, en 3 jours maximum après le tri.</p>
+<div class="need"><span>Vêtements adultes</span><b>35 pièces</b></div>
+<div class="need"><span>Couvertures légères</span><b>15 pièces</b></div>
+<div class="need"><span>Chaussures adultes</span><b>15 paires</b></div>
+</div></div>
+</div>
+<p class="note" style="margin-top:14px">Structures types du projet Share &amp; Care (bénéficiaires ciblés de la présentation). Les partenariats sont confirmés par l'équipe avant chaque distribution.</p>
+</section>
+
+<section class="grid g2">
+<form class="card local-form tilt" data-kind="Demande d'organisation">
+<h2>📋 Déposer un besoin</h2>
+<div class="row2">
+<div><label>Nom de l'organisation</label><input name="organisation" required placeholder="Ex. : Dar Al Aytam…"></div>
+<div><label>Type</label><select name="type"><option>Orphelinat</option><option>Maison de retraite</option><option>Association de familles</option><option>Centre social</option><option>Autre structure solidaire</option></select></div>
+</div>
+<div class="row2">
+<div><label>Ville / quartier</label><input name="ville" required></div>
+<div><label>Contact (tél. / e-mail)</label><input name="contact" required></div>
+</div>
+<label>Besoins (types, tailles, quantités)</label>
+<textarea name="besoins" rows="3" placeholder="Ex. : 30 manteaux enfants 6–10 ans, 20 pulls adultes…"></textarea>
+<label>Nombre de bénéficiaires</label><input name="beneficiaires" type="number" min="1" placeholder="Ex. : 45">
+<button class="btn" type="submit">Envoyer la demande</button>
+<div class="success"></div>
+</form>
+
+<div>
+<div class="card tilt"><div class="z"><h3>Comment ça marche pour vous ?</h3>
+<ul class="clean">
+<li>Vous déposez vos besoins ici</li>
+<li>L'équipe valide et prépare les lots triés par taille &amp; catégorie</li>
+<li>Distribution organisée ensemble, en 3 jours maximum</li>
+<li>Bilan et remerciements en fin de projet (J22–J26)</li>
+</ul></div></div>
+<div class="card" style="margin-top:20px"><h3>Mes demandes</h3><div id="myDemands"></div></div>
+</div>
+</section>
+</main>
+
+<footer><img src="assets/logo-mark.png" alt="Share & Care">
+<p><b>Share &amp; Care</b> — « Donnez avec le cœur, partagez le bonheur »</p>
+<p class="note" style="color:#B9D3B2;margin-top:8px">Plateforme de démonstration du projet étudiant · EST Salé</p></footer>
+<script src="app.js"></script></body></html>
